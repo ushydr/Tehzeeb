@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tehzeeb Bakery | FAQ</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <header>
+    <a href="index.html" class="logo">Tehzeeb <span>Bakery</span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="main-nav">☰</button>
+    <nav id="main-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="order.html">Order</a></li>
+        <li><a href="faq.html" aria-current="page">FAQ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <h1>Frequently Asked Questions</h1>
+    <div class="filter-bar">
+      <label for="faq-search" class="visually-hidden">Search FAQ</label>
+      <input type="search" id="faq-search" placeholder="Search questions…">
+    </div>
+
+    <div id="faq-list">
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">Do you take custom cake orders?</button>
+        <div class="faq-answer"><p>Yes — please place the order at least 3 days in advance using the Order form or by phone.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">Is there home delivery?</button>
+        <div class="faq-answer"><p>We deliver within 5 km of F-7 Markaz for orders above Rs. 1,500. Otherwise, please collect from the shop.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">Do you have eggless items?</button>
+        <div class="faq-answer"><p>Yes — our Multigrain Loaf and Milk Bread are eggless. For cakes, please ask when ordering.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">How early must I order?</button>
+        <div class="faq-answer"><p>Breads: same-day by 10 am. Cakes: 3 days. Custom designs: 5 days.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">What are your opening hours?</button>
+        <div class="faq-answer"><p>Mon–Sat 8:00 am – 9:00 pm; Sun 10:00 am – 6:00 pm.</p></div>
+      </div>
+    </div>
+
+    <section class="teaser" style="margin-top: 2rem;">
+      <h2>Still have a question?</h2>
+      <p>Use the <a href="order.html">Order / Contact</a> form and we will reply within one working day.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-info">
+      <strong>Tehzeeb Bakery</strong> · Shop 12, Street 4, F-7 Markaz, Islamabad · <a href="tel:+923001234567">0300-1234567</a> · Mon–Sat 8am–9pm, Sun 10am–6pm
+    </div>
+    <ul class="footer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="order.html">Order</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+    </ul>
+    <p class="footer-copy">© 2026 Tehzeeb Bakery. All rights reserved.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    document.getElementById('faq-search').addEventListener('input', (e) => {
+      const term = e.target.value.toLowerCase();
+      document.querySelectorAll('.faq-item').forEach(item => {
+        item.style.display = item.textContent.toLowerCase().includes(term) ? '' : 'none';
+      });
+    });
+  </script>
+</body>
+</html>
